@@ -29,7 +29,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@book000/eslint-config": "1.18.17",
+    "@book000/eslint-config": "1.18.18",
     "@types/node": "26.6.12",
     "eslint": "10.17.0",
     "prettier": "3.10.3",
