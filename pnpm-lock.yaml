@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       chrome-devtools-mcp:
-        specifier: 1.16.0
-        version: 1.16.0
+        specifier: 1.17.0
+        version: 1.17.0
     devDependencies:
       '@book000/eslint-config':
         specifier: 1.18.21
@@ -563,8 +563,8 @@ packages:
   change-case@5.4.4:
     resolution: {integrity: sha512-HRQyTk2/YPEkt9TnUPbOpr64Uw3KOicFWPVBb+xiHvd6eBx/qPr9xqfBFDT8P2vWsvvz4jbEkfDe71W3VyNu2w==}
 
-  chrome-devtools-mcp@1.16.0:
-    resolution: {integrity: sha512-0t1cGc7vJ/msIvAqCklLOA7APphfSSkwdzQiO7wYbLXoJD1aswPfiBpR3K271i/5/6Den7seXCnkeXGVO0G1aw==}
+  chrome-devtools-mcp@1.17.0:
+    resolution: {integrity: sha512-ak40ip3Q5hp9U45Dta4nKM1rmG1PhKO66JoQvR1jCdfqK8m/HWPxEhXC9LZT4VVenAUkNjkfnYCjrisX53rHPg==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
     hasBin: true
     peerDependencies:
@@ -1606,7 +1606,7 @@ snapshots:
 
   change-case@5.4.4: {}
 
-  chrome-devtools-mcp@1.16.0: {}
+  chrome-devtools-mcp@1.17.0: {}
 
   ci-info@4.5.0: {}
 
